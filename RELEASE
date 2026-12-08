@@ -1,0 +1,7 @@
+Application: Planner
+Version: 0.4.1
+Release type: Public release candidate
+Runtime: Python standard library, SQLite, HTML, CSS and JavaScript
+Persistent data: ./data/planner.db (mounted at /data/planner.db in the container)
+Database compatibility: The startup migration is additive and preserves existing planner records.
+Default timezone: UTC (fixed-offset selector from UTC-12 through UTC+12).
