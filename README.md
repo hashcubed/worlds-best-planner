@@ -1,4 +1,4 @@
-<img width="1408" height="791" alt="image" src="https://github.com/user-attachments/assets/d7df8fa5-4831-40d3-9ae6-934198efb940" /># Planner
+#Planner
 
 An account-free planner designed to run on a home server, homelab or other private Docker host. It combines a to-do list, monthly calendar, repeating tasks, revision schedules, a rolling short-cycle list and project boards in one small application.
 
@@ -24,6 +24,7 @@ An account-free planner designed to run on a home server, homelab or other priva
 - <img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/9fa49360-b34e-45e0-b8d5-73145788a74c" />
 - <img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/3dec1e92-c751-45ce-be2d-90303a4d7b9e" />
 - <img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/5c888cb8-916c-45e3-878d-c88ac9c08559" />
+- <img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/d7df8fa5-4831-40d3-9ae6-934198efb940" />
 
 See [docs/FEATURES.md](docs/FEATURES.md) for the full feature guide.
 
