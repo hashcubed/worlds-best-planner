@@ -1,4 +1,4 @@
-#Planner
+Planner
 
 An account-free planner designed to run on a home server, homelab or other private Docker host. It combines a to-do list, monthly calendar, repeating tasks, revision schedules, a rolling short-cycle list and project boards in one small application.
 
